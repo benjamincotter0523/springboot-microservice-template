@@ -15,7 +15,6 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultHandlers.print;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 import static top.graduation.rs.RestaurantTestData.*;
-import static top.graduation.rs.TestUtil.assertMatch;
 
 /**
  * Created by Joanna Pakosh on Сент., 2018
